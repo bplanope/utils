@@ -1,4 +1,4 @@
-# Event-based Vision Resources
+# Yukonoo
 
 ## <a href="https://eventvision-robotics.github.io/iros_workshop/"> IROS 2025 Workshop on Event-Based Vision.</a>
 ## <a href="https://sites.google.com/view/neurobots2025"> IROS 2025 Event-based Stereo SLAM Challenge.</a> Submission until Sep 30th, 2025.
@@ -3627,5 +3627,5 @@ MSc. Thesis, Université Laval, Canada, 2022.
 <br><br>
 <a name="contributing"></a>
 # Contributing
-Please see [CONTRIBUTING](https://github.com/uzh-rpg/event-based_vision_resources/blob/master/Contributing.md) for details.
+Please see [CONTRIBUTING](https://github.com/uzh-rpg/Yukonoo/blob/master/Contributing.md) for details.
 ***
